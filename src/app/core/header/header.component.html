@@ -1,0 +1,53 @@
+<header class="fixed w-full top-0 left-0 z-50 transition-all duration-300 ease-in-out font-poppins"
+  [class.bg-white]="scrolled" [class.shadow-md]="scrolled" [class.bg-transparent]="!scrolled">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4 md:py-3">
+
+    <!-- Logo -->
+    <a routerLink="/" class="flex items-center space-x-2">
+      <span class="text-2xl font-bold text-purple-700 tracking-tight">MyPortfolio</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex space-x-8 items-center">
+      <a routerLink="/" routerLinkActive="active-nav" [routerLinkActiveOptions]="{exact:true}" class="nav-link">Home</a>
+      <a routerLink="/about" routerLinkActive="active-nav" class="nav-link">About</a>
+      <a routerLink="/projects" routerLinkActive="active-nav" class="nav-link">Projects</a>
+      <a routerLink="/contact" routerLinkActive="active-nav" class="nav-link">Contact</a>
+
+      <!-- View CV Button -->
+      <button (click)="openResume()"
+        class="bg-purple-700 text-white px-5 py-2 rounded-full shadow-md hover:bg-purple-800 hover:-translate-y-1 hover:shadow-xl transition-all duration-300 font-semibold text-sm inline-flex items-center gap-2">
+        <i class="bi bi-file-earmark-person"></i> View CV
+      </button>
+    </nav>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="md:hidden focus:outline-none" (click)="toggleMenu()">
+      <svg *ngIf="!mobileMenuOpen" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+        stroke="currentColor" class="w-8 h-8 text-purple-700">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5m-16.5 6h16.5m-16.5 6h16.5" />
+      </svg>
+      <svg *ngIf="mobileMenuOpen" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+        stroke="currentColor" class="w-8 h-8 text-purple-700">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Dropdown -->
+  <div *ngIf="mobileMenuOpen" class="md:hidden bg-white border-t border-gray-200 animate-slide-down shadow-lg">
+    <nav class="flex flex-col p-5 space-y-3 text-center">
+      <a routerLink="/" routerLinkActive="active-nav" [routerLinkActiveOptions]="{exact:true}" (click)="toggleMenu()"
+        class="nav-link-mobile">Home</a>
+      <a routerLink="/about" routerLinkActive="active-nav" (click)="toggleMenu()" class="nav-link-mobile">About</a>
+      <a routerLink="/projects" routerLinkActive="active-nav" (click)="toggleMenu()" class="nav-link-mobile">Projects</a>
+      <a routerLink="/contact" routerLinkActive="active-nav" (click)="toggleMenu()" class="nav-link-mobile">Contact</a>
+
+      <!-- Mobile View CV Button -->
+      <button (click)="openResume()" 
+        class="bg-purple-700 text-white px-5 py-2 rounded-full hover:bg-purple-800 hover:-translate-y-1 hover:shadow-lg transition-all font-semibold text-sm inline-flex items-center gap-2 justify-center">
+        <i class="bi bi-file-earmark-person"></i> View CV
+      </button>
+    </nav>
+  </div>
+</header>

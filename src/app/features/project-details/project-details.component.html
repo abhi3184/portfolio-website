@@ -1,0 +1,60 @@
+<section class="min-h-screen bg-gradient-to-b from-white to-purple-50 py-24 text-center font-poppins">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- HERO SECTION -->
+    <h1 class="text-5xl font-bold text-purple-900 mb-4">{{ project?.title }}</h1>
+    <p class="text-gray-700 max-w-2xl mx-auto mb-10 leading-relaxed font-inter">{{ project?.description }}</p>
+
+    <div class="flex flex-wrap justify-center gap-4 mb-12">
+      <!-- <a [href]="project?.live" target="_blank"
+         class="bg-purple-700 text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-purple-800 hover:scale-105 transition flex items-center gap-2">
+        <i class="bi bi-box-arrow-up-right"></i> Live Demo
+      </a> -->
+      <a [href]="project?.code" target="_blank"
+         class="border border-purple-700 text-purple-700 px-6 py-3 rounded-full hover:bg-purple-700 hover:text-white hover:scale-105 transition flex items-center gap-2">
+        <i class="bi bi-github"></i> View Code
+      </a>
+    </div>
+
+    <!-- TECH STACK -->
+    <div class="bg-white rounded-2xl shadow-lg p-8 mb-16 max-w-3xl mx-auto">
+      <h3 class="text-2xl font-semibold text-purple-800 mb-4">Technologies Used</h3>
+      <div class="flex flex-wrap justify-center gap-3">
+        <span *ngFor="let tech of project?.technologies"
+              class="bg-purple-100 text-purple-800 px-4 py-2 rounded-full text-sm font-medium hover:bg-purple-200 transition">
+          {{ tech }}
+        </span>
+      </div>
+    </div>
+
+    <!-- FEATURES -->
+    <div class="bg-gradient-to-br from-purple-700 to-purple-900 text-white rounded-2xl shadow-lg p-10 mb-16">
+      <h3 class="text-2xl font-semibold mb-6">Key Features</h3>
+      <ul class="text-left max-w-2xl mx-auto space-y-3">
+        <li *ngFor="let feature of project?.features"
+            class="flex items-start gap-3 hover:translate-x-1 transition">
+          <i class="bi bi-check-circle-fill text-purple-300 mt-1"></i>
+          <span class="text-purple-50">{{ feature }}</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- SCREENSHOTS GALLERY -->
+    <h3 class="text-3xl font-semibold text-purple-900 mb-8">Project Screenshots</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div *ngFor="let img of project?.screenshots"
+           class="overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transform hover:scale-105 transition-all duration-700">
+        <img [src]="img" alt="Screenshot"
+             class="w-full h-60 object-cover transition-transform duration-700 hover:scale-110" />
+      </div>
+    </div>
+
+    <!-- BACK BUTTON -->
+    <div class="mt-16">
+      <a routerLink="/projects"
+         class="inline-flex items-center px-6 py-3 bg-purple-700 text-white rounded-full shadow-lg hover:bg-purple-800 hover:scale-105 transition-all">
+        <i class="bi bi-arrow-left mr-2"></i> Back to Projects
+      </a>
+    </div>
+  </div>
+</section>

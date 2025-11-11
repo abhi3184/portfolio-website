@@ -1,0 +1,39 @@
+/* Typography */
+h2, h3 {
+  font-family: 'Poppins', sans-serif;
+}
+p, a, li {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Fade-in animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in {
+  animation: fade-in 1s ease-out both;
+}
+.animate-fade-up {
+  animation: fade-in 1s ease-out both;
+}
+.animate-fade-up.delay-100 {
+  animation-delay: 0.2s;
+}
+.animate-fade-up.delay-200 {
+  animation-delay: 0.4s;
+}
+.animate-fade-up.delay-300 {
+  animation-delay: 0.6s;
+}
+
+/* Subtle glow hover for cards */
+#about .hover\\:shadow-purple-300:hover {
+  box-shadow: 0 10px 20px rgba(147, 51, 234, 0.3);
+}

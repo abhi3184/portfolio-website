@@ -1,0 +1,33 @@
+/* Fade-in slide for mobile menu */
+@keyframes slide-down {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-slide-down {
+  animation: slide-down 0.3s ease-out;
+}
+
+/* Desktop nav link */
+.nav-link {
+  @apply text-gray-800 font-medium hover:text-purple-700 transition-colors duration-200 relative;
+}
+.nav-link::after {
+  content: "";
+  @apply absolute left-0 bottom-[-5px] w-0 h-[2px] bg-purple-700 transition-all duration-300;
+}
+.nav-link:hover::after {
+  @apply w-full;
+}
+
+/* Active route style */
+.active-nav {
+  @apply text-purple-700 font-semibold;
+}
+.active-nav::after {
+  @apply w-full;
+}
+
+/* Mobile nav link */
+.nav-link-mobile {
+  @apply text-gray-800 font-semibold hover:text-purple-700 transition;
+}

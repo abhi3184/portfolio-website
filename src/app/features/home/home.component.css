@@ -1,0 +1,34 @@
+/* Gentle floating hover effect */
+#services .group:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+/* Smooth fade-up animation (if not already added) */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 1s ease-out both;
+}
+
+
+#testimonials img {
+  transition: transform 0.5s ease;
+}
+#testimonials img:hover {
+  transform: scale(1.1) rotate(3deg);
+}
+#testimonials p {
+  transition: color 0.3s ease;
+}
+#testimonials p:hover {
+  color: #7e22ce;
+}

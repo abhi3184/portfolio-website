@@ -1,0 +1,28 @@
+#projects img {
+  transition: transform 0.7s ease;
+}
+
+#projects .group:hover img {
+  transform: scale(1.1);
+}
+
+#projects .group:hover {
+  box-shadow: 0 20px 40px rgba(147, 51, 234, 0.15);
+}
+
+#projects h3, #projects p {
+  transition: all 0.4s ease;
+}
+
+#projects .group:hover h3 {
+  transform: translateY(-3px);
+}
+
+#projects a {
+  transition: all 0.3s ease;
+}
+
+#projects a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+}

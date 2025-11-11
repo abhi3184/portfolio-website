@@ -1,0 +1,266 @@
+<!-- HERO SLIDER -->
+<app-slider></app-slider>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="py-20 bg-white text-center text-purple-900 px-6 font-inter" appAnimateOnScroll>
+  <h2 class="text-4xl font-bold mb-6 font-poppins">About Me</h2>
+  <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8">
+    <img src="../../../assets/e16663cd-8ca4-41cc-87d3-05d4dbe83660 (1).txt"
+      alt="Profile"
+      class="rounded-full w-48 h-48 object-cover shadow-xl border-4 border-purple-300 hover:scale-105 transition-transform duration-500">
+    <p class="text-lg text-gray-700 leading-relaxed text-left font-inter">
+      I'm a <span class="font-semibold text-purple-700">Frontend Developer</span> specializing in
+      <b>Angular 14+</b>, <b>JavaScript</b>, <b>Bootstrap</b>, <b>HTML</b>, <b>CSS</b>. I build modern, performant, and
+      engaging web
+      applications with a strong focus on user experience and design aesthetics.
+    </p>
+  </div>
+  <button (click)="openResume()"
+    class="mt-8 inline-block bg-purple-700 text-white px-6 py-3 rounded-full shadow-lg hover:bg-purple-800 hover:scale-105 transition font-poppins">
+    Download Resume
+</button>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-20 bg-gradient-to-b from-white to-purple-50 text-center font-inter" appAnimateOnScroll>
+  <h2 class="text-4xl font-bold text-purple-900 mb-12 font-poppins">What I Do</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto px-6">
+
+    <!-- Frontend -->
+    <div
+      class="relative group bg-white rounded-2xl shadow-lg hover:shadow-purple-300 transition-all duration-500 hover:-translate-y-3 overflow-hidden border border-purple-100">
+      <div
+        class="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-br from-purple-600 to-purple-400 transition duration-700">
+      </div>
+      <div class="relative z-10 p-10">
+        <div
+          class="w-20 h-20 mx-auto flex items-center justify-center rounded-full bg-gradient-to-br from-purple-100 to-purple-200 text-purple-700 text-5xl shadow-inner group-hover:scale-110 transition">
+          <i class="bi bi-laptop"></i>
+        </div>
+        <h3
+          class="text-2xl font-semibold mt-6 mb-3 text-purple-800 group-hover:text-white transition-colors duration-500 font-poppins">
+          Frontend Development
+        </h3>
+        <p class="text-gray-600 group-hover:text-purple-50 transition-colors duration-500 font-inter">
+          Building lightning-fast, responsive, and accessible Angular web apps styled with Tailwind CSS.
+        </p>
+      </div>
+    </div>
+
+    <!-- Backend -->
+    <div
+      class="relative group bg-white rounded-2xl shadow-lg hover:shadow-purple-300 transition-all duration-500 hover:-translate-y-3 overflow-hidden border border-purple-100">
+      <div
+        class="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-br from-purple-600 to-purple-400 transition duration-700">
+      </div>
+      <div class="relative z-10 p-10">
+        <div
+          class="w-20 h-20 mx-auto flex items-center justify-center rounded-full bg-gradient-to-br from-purple-100 to-purple-200 text-purple-700 text-5xl shadow-inner group-hover:scale-110 transition">
+          <i class="bi bi-server"></i>
+        </div>
+        <h3
+          class="text-2xl font-semibold mt-6 mb-3 text-purple-800 group-hover:text-white transition-colors duration-500 font-poppins">
+          Backend Integration
+        </h3>
+        <p class="text-gray-600 group-hover:text-purple-50 transition-colors duration-500 font-inter">
+          Robust and scalable backend integration with APIs, databases, and authentication using Node.js or .NET Core.
+        </p>
+      </div>
+    </div>
+
+    <!-- UI/UX -->
+    <div
+      class="relative group bg-white rounded-2xl shadow-lg hover:shadow-purple-300 transition-all duration-500 hover:-translate-y-3 overflow-hidden border border-purple-100">
+      <div
+        class="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-br from-purple-600 to-purple-400 transition duration-700">
+      </div>
+      <div class="relative z-10 p-10">
+        <div
+          class="w-20 h-20 mx-auto flex items-center justify-center rounded-full bg-gradient-to-br from-purple-100 to-purple-200 text-purple-700 text-5xl shadow-inner group-hover:scale-110 transition">
+          <i class="bi bi-brush"></i>
+        </div>
+        <h3
+          class="text-2xl font-semibold mt-6 mb-3 text-purple-800 group-hover:text-white transition-colors duration-500 font-poppins">
+          UI / UX Design
+        </h3>
+        <p class="text-gray-600 group-hover:text-purple-50 transition-colors duration-500 font-inter">
+          Designing sleek, user-friendly interfaces and crafting digital experiences that captivate users.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="py-20 bg-purple-50 text-center font-inter" appAnimateOnScroll>
+  <h2 class="text-4xl font-bold text-purple-900 mb-12 font-poppins">Skills & Tools</h2>
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 max-w-5xl mx-auto">
+    <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-2xl hover:scale-105 transition font-inter">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"
+        class="w-12 h-12 mx-auto mb-3" alt="Angular">
+      <p class="font-medium text-purple-700 font-poppins">Angular</p>
+    </div>
+    <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-2xl hover:scale-105 transition font-inter">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+        class="w-12 h-12 mx-auto mb-3" alt="TypeScript">
+      <p class="font-medium text-purple-700 font-poppins">TypeScript</p>
+    </div>
+    <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-2xl hover:scale-105 transition font-inter">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+        class="w-12 h-12 mx-auto mb-3" alt="JavaScript">
+      <p class="font-medium text-purple-700 font-poppins">JavaScript</p>
+    </div>
+    <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-2xl hover:scale-105 transition font-inter">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+        class="w-12 h-12 mx-auto mb-3" alt="Bootstrap">
+      <p class="font-medium text-purple-700 font-poppins">Bootstrap</p>
+    </div>
+    <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-2xl hover:scale-105 transition font-inter">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg"
+        class="w-12 h-12 mx-auto mb-3" alt=".NET Core">
+      <p class="font-medium text-purple-700 font-poppins">.NET Core</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="py-20 bg-white text-center text-purple-900 px-6 font-inter" appAnimateOnScroll>
+  <h2 class="text-4xl font-bold mb-12 font-poppins">Featured Projects</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition">
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZGFzaGJvYXJkfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500"
+        alt="Project 1" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700 ease-out">
+      <div
+        class="absolute inset-0 bg-purple-900/70 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center">
+        <h3 class="text-xl font-semibold text-white mb-2 font-inter">Employee Dashboard</h3>
+        <p class="text-sm text-purple-100 mb-3 font-inter">Angular + .Net Core</p>
+        <a href="#"
+          class="bg-white text-purple-700 px-4 py-2 rounded-full font-medium hover:bg-purple-100 transition">View
+          Details</a>
+      </div>
+    </div>
+
+    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition">
+      <img src="https://media.istockphoto.com/id/2231582175/photo/bowl-of-split-pigeon-peas-or-toor-dal.webp?a=1&b=1&s=612x612&w=0&k=20&c=hdbmjBL5QCzoDXW2VoqBN9W9WZvNzjyLAsiFYb8DJQw="
+        alt="Project 2" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700 ease-out">
+      <div
+        class="absolute inset-0 bg-purple-900/70 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center">
+        <h3 class="text-xl font-semibold text-white mb-2 font-inter">Agribid Website</h3>
+        <p class="text-sm text-purple-100 mb-3 font-inter">Angular + .Net core</p>
+        <a href="#"
+          class="bg-white text-purple-700 px-4 py-2 rounded-full font-medium hover:bg-purple-100 transition">View
+          Details</a>
+      </div>
+    </div>
+
+    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition">
+      <img src="https://media.istockphoto.com/id/2040237493/photo/person-checking-stock-market-graphs-on-smartphone-in-a-casual-setting.webp?a=1&b=1&s=612x612&w=0&k=20&c=TjrVhQwnIBMtsdaQUQ30nlYCtXjGh5xcx4POBs8Q6Xk="
+        alt="Project 3" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700 ease-out">
+      <div
+        class="absolute inset-0 bg-purple-900/70 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center">
+        <h3 class="text-xl font-semibold text-white mb-2 font-inter">Portfolio</h3>
+        <p class="text-sm text-purple-100 mb-3 font-inter">Angular</p>
+        <a href="#"
+          class="bg-white text-purple-700 px-4 py-2 rounded-full font-medium hover:bg-purple-100 transition">View
+          Details</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section id="contact" class="py-20 bg-purple-700 text-white text-center " appAnimateOnScroll>
+  <h2 class="text-4xl font-bold mb-6 font-poppins">Let’s Build Something Together</h2>
+  <p class="max-w-xl mx-auto mb-8 text-purple-100">
+    Have a project in mind or want to collaborate? I’m open to exciting new opportunities and freelance work.
+  </p>
+  <a routerLink="/contact"
+    class="bg-white text-purple-700 font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-purple-100 hover:scale-105 transition font-poppins">
+    Contact Me
+  </a>
+</section>
+
+
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="py-20 bg-gradient-to-b from-purple-50 to-white text-center" appAnimateOnScroll>
+  <h2 class="text-4xl font-bold text-purple-900 mb-12 font-poppins">What My Clients Say</h2>
+
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 px-6">
+    
+    <!-- Testimonial 1 -->
+    <div
+      class="p-8 bg-white rounded-2xl shadow-lg hover:shadow-purple-200 transform hover:-translate-y-2 transition-all duration-500">
+      <div class="flex justify-center mb-4">
+        <img
+          src="https://randomuser.me/api/portraits/men/45.jpg"
+          alt="Client 1"
+          class="w-20 h-20 rounded-full border-4 border-purple-600 shadow-md"
+        />
+      </div>
+      <p class="text-gray-700 italic mb-4 font-inter">
+        “An exceptional developer! Delivered high-quality work faster than expected.
+        Great communication and attention to detail.”
+      </p>
+      <h3 class="text-purple-800 font-poppins font-semibold">John Carter</h3>
+      <p class="text-sm text-gray-500">CTO, BrightTech Solutions</p>
+      <div class="flex justify-center mt-3 text-yellow-400">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+      </div>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div
+      class="p-8 bg-white rounded-2xl shadow-lg hover:shadow-purple-200 transform hover:-translate-y-2 transition-all duration-500">
+      <div class="flex justify-center mb-4">
+        <img
+          src="https://randomuser.me/api/portraits/women/46.jpg"
+          alt="Client 2"
+          class="w-20 h-20 rounded-full border-4 border-purple-600 shadow-md"
+        />
+      </div>
+      <p class="text-gray-700 italic mb-4 font-inter">
+        “Professional, creative, and very responsive. The new design improved user engagement significantly!”
+      </p>
+      <h3 class="text-purple-800 font-poppins font-semibold">Sophia Lee</h3>
+      <p class="text-sm text-gray-500">Product Manager, DesignFlow</p>
+      <div class="flex justify-center mt-3 text-yellow-400">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-half"></i>
+      </div>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div
+      class="p-8 bg-white rounded-2xl shadow-lg hover:shadow-purple-200 transform hover:-translate-y-2 transition-all duration-500">
+      <div class="flex justify-center mb-4">
+        <img
+          src="https://randomuser.me/api/portraits/men/55.jpg"
+          alt="Client 3"
+          class="w-20 h-20 rounded-full border-4 border-purple-600 shadow-md"
+        />
+      </div>
+      <p class="text-gray-700 italic mb-4 font-inter">
+        “Outstanding front-end development work. The animations and design quality are top-notch.”
+      </p>
+      <h3 class="text-purple-800 font-poppins font-semibold">David Johnson</h3>
+      <p class="text-sm text-gray-500">Founder, NovaWeb</p>
+      <div class="flex justify-center mt-3 text-yellow-400">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+      </div>
+    </div>
+  </div>
+</section>

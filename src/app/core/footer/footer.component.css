@@ -1,0 +1,11 @@
+.footer-link {
+  @apply text-purple-200 hover:text-white transition duration-200 inline-block;
+}
+
+.social-icon {
+  @apply bg-purple-700 hover:bg-white hover:text-purple-700 text-white p-2 rounded-full transition duration-300 shadow-md;
+}
+
+.social-icon:hover {
+  transform: translateY(-3px);
+}
