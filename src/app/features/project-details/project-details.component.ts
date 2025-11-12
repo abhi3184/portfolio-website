@@ -12,25 +12,42 @@ export class ProjectDetailsComponent implements OnInit {
   projects = [
     {
       id: 0,
-      title: 'E-Commerce Dashboard',
-      description: 'A powerful analytics dashboard built using Angular, Tailwind, and Chart.js. It allows admins to monitor orders, sales, and performance in real time.',
+      title: 'Employee Dashboard',
+      description: 'A powerful analytics dashboard built using Angular, and Chart.js. It allows admins to monitor attendance, onboarding, and performance of employee.',
       features: [
         'Interactive charts with Chart.js',
         'Admin authentication with JWT',
         'Responsive layout with Tailwind',
         'Dark mode support'
       ],
-      technologies: ['Angular', 'TailwindCSS', 'Chart.js', 'Node.js', 'MongoDB'],
+      technologies: ['Angular', 'TailwindCSS', 'Chart.js','Git'],
       screenshots: [
-        'https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=900&q=80',
-        'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=900&q=80',
-        'https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=900&q=80'
+        '../../../assets/EmployeeDashboard.png',
+        '../../../assets/HrDashboard.png',
+        '../../../assets/HrEmployeeManagement.png'
       ],
       live: '#',
       code: '#'
     },
     {
       id: 1,
+      title: 'Agribid Website',
+      description: 'A sleek personal portfolio website showcasing projects, skills, and contact information with smooth scroll animations and responsive design.',
+      features: [
+        'Smooth scroll animations',
+        'Fully responsive and mobile-friendly',
+        'Dark and light mode toggle',
+        'Dynamic routing using Angular'
+      ],
+      technologies: ['Angular', 'TailwindCSS', 'Bootstrap Icons', '.net core'],
+      screenshots: [
+        '../../../assets/Untitled.png',
+      ],
+      live: '#',
+      code: '#'
+    },
+    {
+      id: 2,
       title: 'Portfolio Website',
       description: 'A sleek personal portfolio website showcasing projects, skills, and contact information with smooth scroll animations and responsive design.',
       features: [

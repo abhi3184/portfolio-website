@@ -4,7 +4,7 @@
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto px-6">
     <div *ngFor="let project of projects; let i = index"
       class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-700 ease-out border border-purple-100 bg-white"
-      [routerLink]="['/projects', i]">
+      >
 
       <img [src]="project.image" [alt]="project.title"
         class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-700" />

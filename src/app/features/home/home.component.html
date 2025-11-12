@@ -128,43 +128,29 @@
 <!-- PROJECTS SECTION -->
 <section id="projects" class="py-20 bg-white text-center text-purple-900 px-6 font-inter" appAnimateOnScroll>
   <h2 class="text-4xl font-bold mb-12 font-poppins">Featured Projects</h2>
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition">
-      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZGFzaGJvYXJkfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500"
-        alt="Project 1" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700 ease-out">
-      <div
-        class="absolute inset-0 bg-purple-900/70 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center">
-        <h3 class="text-xl font-semibold text-white mb-2 font-inter">Employee Dashboard</h3>
-        <p class="text-sm text-purple-100 mb-3 font-inter">Angular + .Net Core</p>
-        <a href="#"
-          class="bg-white text-purple-700 px-4 py-2 rounded-full font-medium hover:bg-purple-100 transition">View
-          Details</a>
-      </div>
-    </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto px-6">
+    <div *ngFor="let project of projects; let i = index"
+      class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-700 ease-out border border-purple-100 bg-white"
+      >
 
-    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition">
-      <img src="https://media.istockphoto.com/id/2231582175/photo/bowl-of-split-pigeon-peas-or-toor-dal.webp?a=1&b=1&s=612x612&w=0&k=20&c=hdbmjBL5QCzoDXW2VoqBN9W9WZvNzjyLAsiFYb8DJQw="
-        alt="Project 2" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700 ease-out">
-      <div
-        class="absolute inset-0 bg-purple-900/70 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center">
-        <h3 class="text-xl font-semibold text-white mb-2 font-inter">Agribid Website</h3>
-        <p class="text-sm text-purple-100 mb-3 font-inter">Angular + .Net core</p>
-        <a href="#"
-          class="bg-white text-purple-700 px-4 py-2 rounded-full font-medium hover:bg-purple-100 transition">View
-          Details</a>
-      </div>
-    </div>
+      <img [src]="project.image" [alt]="project.title"
+        class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-700" />
 
-    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition">
-      <img src="https://media.istockphoto.com/id/2040237493/photo/person-checking-stock-market-graphs-on-smartphone-in-a-casual-setting.webp?a=1&b=1&s=612x612&w=0&k=20&c=TjrVhQwnIBMtsdaQUQ30nlYCtXjGh5xcx4POBs8Q6Xk="
-        alt="Project 3" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700 ease-out">
       <div
-        class="absolute inset-0 bg-purple-900/70 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center">
-        <h3 class="text-xl font-semibold text-white mb-2 font-inter">Portfolio</h3>
-        <p class="text-sm text-purple-100 mb-3 font-inter">Angular</p>
-        <a href="#"
-          class="bg-white text-purple-700 px-4 py-2 rounded-full font-medium hover:bg-purple-100 transition">View
-          Details</a>
+        class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-700/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 flex flex-col justify-end p-6">
+        <h3 class="text-white text-2xl font-poppins font-semibold mb-2">{{ project.title }}</h3>
+        <p class="text-purple-100 font-inter mb-4">{{ project.description }}</p>
+
+        <div class="flex gap-4 justify-center">
+          <a [routerLink]="['/projects', i]"
+            class="bg-white/90 text-purple-700 font-semibold px-4 py-2 rounded-full hover:bg-white hover:scale-105 transition flex items-center gap-2">
+            <i class="bi bi-box-arrow-up-right"></i> View Details
+          </a>
+          <a [href]="project.code" target="_blank"
+            class="border border-white text-white px-4 py-2 rounded-full hover:bg-white hover:text-purple-700 hover:scale-105 transition flex items-center gap-2">
+            <i class="bi bi-github"></i> Code
+          </a>
+        </div>
       </div>
     </div>
   </div>
